@@ -2,7 +2,7 @@
 
 An open, regularly updated directory of AI tools, maintained by the editorial team at Art of the Startup. Each tool has a full written profile rather than a one-line blurb scraped from a homepage.
 
-**26 entries · updated 2026-12-07** · Browsable version: **[https://artofthestart.github.io/ai-tools-directory/](https://artofthestart.github.io/ai-tools-directory/)**
+**27 entries · updated 2026-12-14** · Browsable version: **[https://artofthestart.github.io/ai-tools-directory/](https://artofthestart.github.io/ai-tools-directory/)**
 
 > Every entry links to a written profile covering what the tool does, its core features, how pricing works, and who it suits.
 
@@ -17,8 +17,8 @@ not placement in this list or a position in the ordering.
 
 ## Contents
 
+- [Code & IT](#code--it) (5)
 - [Image](#image) (5)
-- [Code & IT](#code--it) (4)
 - [Business](#business) (3)
 - [Chatbot](#chatbot) (3)
 - [Text & Writing](#text--writing) (3)
@@ -30,6 +30,16 @@ not placement in this list or a position in the ordering.
 
 ---
 
+### Code & IT
+
+| Tool | What it does | Category | Website |
+|---|---|---|---|
+| **[Floot](https://artofthestart.com/ai-tools/floot/)** | Build and host real web and mobile apps from inside Claude, ChatGPT, and Cursor. | Code & IT | [floot.com](https://floot.com/) |
+| **[Hugging Face](https://artofthestart.com/ai-tools/hugging-face/)** | A hub for hosting, sharing, and running machine learning models, datasets, and apps. | Code & IT | [huggingface.co](https://huggingface.co) |
+| **[OpenAI Platform](https://artofthestart.com/ai-tools/openai-platform/)** | The API and developer platform behind GPT models, agents, and OpenAI's other AI tools. | Code & IT | [openai.com](https://openai.com/api/) |
+| **[OpenRouter](https://artofthestart.com/ai-tools/openrouter/)** | One API for 400+ AI models, so you never rebuild your integration again. | Code & IT | [openrouter.ai](https://openrouter.ai) |
+| **[Replit](https://artofthestart.com/ai-tools/replit/)** | Describe an app in plain language and Replit's Agent builds and deploys it. | Code & IT | [replit.com](https://replit.com) |
+
 ### Image
 
 | Tool | What it does | Category | Website |
@@ -39,15 +49,6 @@ not placement in this list or a position in the ordering.
 | **[Photoroom](https://artofthestart.com/ai-tools/photoroom/)** | AI background remover and product-photo studio trusted by 80M+ users. | Image | [photoroom.com](https://www.photoroom.com) |
 | **[remove.bg](https://artofthestart.com/ai-tools/remove-bg/)** | One-click AI tool that strips the background out of any photo in seconds. | Image | [remove.bg](https://www.remove.bg) |
 | **[Shutterstock AI](https://artofthestart.com/ai-tools/shutterstock-ai/)** | A stock media library with a built-in AI image and video generator. | Image | [shutterstock.com](https://www.shutterstock.com) |
-
-### Code & IT
-
-| Tool | What it does | Category | Website |
-|---|---|---|---|
-| **[Hugging Face](https://artofthestart.com/ai-tools/hugging-face/)** | A hub for hosting, sharing, and running machine learning models, datasets, and apps. | Code & IT | [huggingface.co](https://huggingface.co) |
-| **[OpenAI Platform](https://artofthestart.com/ai-tools/openai-platform/)** | The API and developer platform behind GPT models, agents, and OpenAI's other AI tools. | Code & IT | [openai.com](https://openai.com/api/) |
-| **[OpenRouter](https://artofthestart.com/ai-tools/openrouter/)** | One API for 400+ AI models, so you never rebuild your integration again. | Code & IT | [openrouter.ai](https://openrouter.ai) |
-| **[Replit](https://artofthestart.com/ai-tools/replit/)** | Describe an app in plain language and Replit's Agent builds and deploys it. | Code & IT | [replit.com](https://replit.com) |
 
 ### Business
 
@@ -127,7 +128,7 @@ to Art of the Startup is all we ask.
 ## Other lists from Art of the Startup
 
 - [Startup & Company Directory](https://github.com/artofthestart/startup-directory) — 42 entries
-- [Founder & Operator Profiles](https://github.com/artofthestart/founder-profiles) — 34 entries
+- [Founder & Operator Profiles](https://github.com/artofthestart/founder-profiles) — 33 entries
 
 ## Corrections
 

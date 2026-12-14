@@ -3,8 +3,8 @@
   "description": "Every entry links to a written profile covering what the tool does, its core features, how pricing works, and who it suits.",
   "source": "https://artofthestart.com",
   "licence": "CC-BY-4.0",
-  "updated": "2026-12-07",
-  "count": 26,
+  "updated": "2026-12-14",
+  "count": 27,
   "entries": [
     {
       "name": "Adobe Firefly",
@@ -47,6 +47,13 @@
       "category": "Voice & Audio",
       "website": "https://elevenlabs.io",
       "profile": "https://artofthestart.com/ai-tools/elevenlabs/"
+    },
+    {
+      "name": "Floot",
+      "description": "Build and host real web and mobile apps from inside Claude, ChatGPT, and Cursor.",
+      "category": "Code & IT",
+      "website": "https://floot.com/",
+      "profile": "https://artofthestart.com/ai-tools/floot/"
     },
     {
       "name": "Ghosts AI Writer",
