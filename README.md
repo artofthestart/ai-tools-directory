@@ -2,7 +2,7 @@
 
 An open, regularly updated directory of AI tools, maintained by the editorial team at Art of the Startup. Each tool has a full written profile rather than a one-line blurb scraped from a homepage.
 
-**27 entries · updated 2026-12-14** · Browsable version: **[https://artofthestart.github.io/ai-tools-directory/](https://artofthestart.github.io/ai-tools-directory/)**
+**27 entries · updated 2026-12-21** · Browsable version: **[https://artofthestart.github.io/ai-tools-directory/](https://artofthestart.github.io/ai-tools-directory/)**
 
 > Every entry links to a written profile covering what the tool does, its core features, how pricing works, and who it suits.
 
@@ -127,8 +127,8 @@ to Art of the Startup is all we ask.
 
 ## Other lists from Art of the Startup
 
-- [Startup & Company Directory](https://github.com/artofthestart/startup-directory) — 42 entries
-- [Founder & Operator Profiles](https://github.com/artofthestart/founder-profiles) — 33 entries
+- [Startup & Company Directory](https://github.com/artofthestart/startup-directory) — 43 entries
+- [Founder & Operator Profiles](https://github.com/artofthestart/founder-profiles) — 39 entries
 
 ## Corrections
 
